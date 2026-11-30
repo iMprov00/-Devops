@@ -13,3 +13,4 @@
 | 08 | Повторение перед экзаменом Linux | [08-linux-review.md](08-linux-review.md) | [PDF](08-linux-review.pdf) |
 | 09 | Разбор инцидента ops-statusboard | [09-ops-statusboard-incident.md](09-ops-statusboard-incident.md) | [PDF](09-ops-statusboard-incident.pdf) |
 | 10 | Разбор инцидента lab-logfeed | [10-lab-logfeed-incident.md](10-lab-logfeed-incident.md) | [PDF](10-lab-logfeed-incident.pdf) |
+| 11 | Итоговый экзамен Linux: lab-announce | [11-lab-announce-exam.md](11-lab-announce-exam.md) | [PDF](11-lab-announce-exam.pdf) |
