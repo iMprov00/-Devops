@@ -10,4 +10,5 @@
 | 03 | Диск, файлы, поиск и архивы | [03-disks-files-search-archives.md](03-disks-files-search-archives.md) | [PDF](03-disks-files-search-archives.pdf) |
 | 04 | Основы Bash и проверка скрипта | [04-bash-basics.md](04-bash-basics.md) | [PDF](04-bash-basics.pdf) |
 | 05 | Диагностика сети: IP, маршрут, TCP, HTTP и DNS | [05-network-diagnostics.md](05-network-diagnostics.md) | [PDF](05-network-diagnostics.pdf) |
+| 08 | Повторение перед экзаменом Linux | [08-linux-review.md](08-linux-review.md) | [PDF](08-linux-review.pdf) |
 | 10 | Разбор инцидента lab-logfeed | [10-lab-logfeed-incident.md](10-lab-logfeed-incident.md) | [PDF](10-lab-logfeed-incident.pdf) |
