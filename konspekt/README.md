@@ -5,4 +5,5 @@
 
 | № | Тема | Markdown | PDF |
 |---|---|---|---|
+| 01 | Пользователи, группы и права доступа | [01-users-and-permissions.md](01-users-and-permissions.md) | [PDF](01-users-and-permissions.pdf) |
 | 10 | Разбор инцидента lab-logfeed | [10-lab-logfeed-incident.md](10-lab-logfeed-incident.md) | [PDF](10-lab-logfeed-incident.pdf) |
